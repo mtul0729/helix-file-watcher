@@ -1,5 +1,9 @@
 # Helix file watcher plugin
 
+> **Status: paused (2026-11-27).** File watching belongs in Helix core, not a
+> plugin. Waiting on [#1125](https://github.com/helix-editor/helix/issues/1125) /
+> [#14544](https://github.com/helix-editor/helix/pull/14544). Code kept for reference.
+
 This is a helix plugin made using steel. To install, you can use the `forge` command line tool,
 which also requires having a rust toolchain installed.
 
